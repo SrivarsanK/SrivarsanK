@@ -4,12 +4,12 @@
 
 # 🧑 K. Srivarsan
 
-**`AI, Systems & Full-Stack Developer`** | Building code-native dev tools, real-time AI/ML systems, and embedded digital twins.
+**`AI, Systems & Full-Stack Developer`** | Building dev tools, AI systems, and embedded digital twins.
 
-- 🌟 Currently building **[Glide](https://github.com/SrivarsanK/Glide)** (`★230` · `2,868+ npm` · [glidesrc.com](https://www.glidesrc.com/)) & **[PranRakshak](https://github.com/SrivarsanK/PranRakshak)** (*Vishwakarma Awards Stage 3*)
-- ⚡ Technical Lead @ **DSC SRM IST Ramapuram** · Organizer @ **[Hackcelerate](https://www.hackcelerate.org/)** (3,700+ participants)
-- 🎓 B.Tech Artificial Intelligence, SRM Institute of Science & Technology (Ramapuram) | Class of 2028 (`CGPA 9.19/10`)
-- 🌐 Portfolio & Rust/WASM OS: **[srivarsank.github.io](https://srivarsank.github.io/)** · 📍 Chennai, Tamil Nadu, India
+- 🌟 Building **[Glide](https://github.com/SrivarsanK/Glide)** (`230★`, `2,868+ npm`) and **[PranRakshak](https://github.com/SrivarsanK/PranRakshak)** (Vishwakarma Awards Stage 3)
+- ⚡ Technical Lead at **DSC SRM IST Ramapuram** | Organizer, **[Hackcelerate](https://www.hackcelerate.org/)** (3,700+ participants)
+- 🎓 B.Tech AI, SRM Institute of Science & Technology (Ramapuram) | Class of 2028
+- 🌐 **[srivarsank.github.io](https://srivarsank.github.io/)** | 📍 Chennai, Tamil Nadu, India
 
 ---
 
@@ -17,7 +17,7 @@
 
 [![My Skills](https://skillicons.dev/icons?i=py,ts,js,c,cpp,java,rust,react,nextjs,astro,vue,svelte,nodejs,fastapi,tailwind,pytorch,postgres,sqlite,mysql,redis,aws,cloudflare,docker,git,github,githubactions,vite,vitest,discordjs,figma&theme=light&perline=15)](https://skillicons.dev)
 
-**Also comfortable with:** SQL, WebSockets, MQTT & SSE, LangGraph & Multi-Agent LLMs, AST/CST Tooling (Babel, Recast, PostCSS), Data Structures, Algorithms & OOP, Model Context Protocol (MCP), GSAP & Lenis, 1D-FVM Physics Simulation & Kalman Filtering, Express, Remotion, FFmpeg, WhisperX & Motion Pipelines, XGBoost & Applied ML, Dioxus & WebAssembly (WASM), ESP32-C3 & BLE Mesh, Linux Systems & Tokio Daemons, React Native, Supabase & Convex
+**Also comfortable with:** LangGraph, LLMs, MCP, AST/CST (Babel, Recast), XGBoost, ESP32-C3 & BLE Mesh, Kalman Filtering, WebSockets/MQTT, Rust/WASM, CI/CD, Playwright
 
 ---
 
@@ -27,61 +27,97 @@
   <tr>
     <td align="center" width="33%" valign="top">
       <a href="https://www.glidesrc.com/">
-        <img src="https://raw.githubusercontent.com/SrivarsanK/SrivarsanK/main/glide.png" width="100%" alt="Glide Visual Editor"/>
+        <img src="https://raw.githubusercontent.com/SrivarsanK/SrivarsanK/main/glide.png?v=2" width="100%" alt="Glide Visual Editor"/>
       </a>
       <br/><br/>
       <b><a href="https://github.com/SrivarsanK/Glide">Glide</a></b><br/>
-      <sub>Local-first visual editor for React, Next.js, Vue, Svelte & Astro with atomic AST write-back, 18 MCP tools & 909 tests.</sub><br/><br/>
+      <sub>Local-first visual editor for React, Vue, Svelte & Astro with atomic AST write-back and 18 MCP tools.</sub><br/><br/>
       <a href="https://github.com/SrivarsanK/Glide">
-        <img src="https://img.shields.io/badge/TYPE-OPEN%20SOURCE%20%7C%20230%20Stars-red?style=flat-square" alt="Open Source"/>
+        <img src="https://img.shields.io/badge/OPEN%20SOURCE-230%20Stars%20%7C%20v3.1-dc2626?style=flat-square" alt="Open Source"/>
       </a><br/>
       <sub>🔗 <a href="https://github.com/SrivarsanK/Glide"><b>GitHub</b></a> · <a href="https://www.glidesrc.com/"><b>glidesrc.com</b></a> · <a href="https://www.npmjs.com/package/@srivarsank/glide"><b>npm (2,868+)</b></a></sub><br/>
       <sub><b>Tags:</b> TypeScript · AST · Vite · MCP</sub>
     </td>
     <td align="center" width="33%" valign="top">
+      <a href="https://github.com/SrivarsanK/PranRakshak">
+        <img src="https://raw.githubusercontent.com/SrivarsanK/SrivarsanK/main/pranrakshak.png" width="100%" alt="PranRakshak Mine Gas-Leak Digital Twin"/>
+      </a>
+      <br/><br/>
+      <b><a href="https://github.com/SrivarsanK/PranRakshak">PranRakshak</a></b><br/>
+      <sub>Offline ESP32-C3 BLE Mesh and 1D-FVM mine gas-leak digital twin with 0.130m median localization error.</sub><br/><br/>
+      <a href="https://www.vishwakarma-awards.org/">
+        <img src="https://img.shields.io/badge/AWARDS-Vishwakarma%20%7C%20Stage%203-0284c7?style=flat-square" alt="Vishwakarma Awards Stage 3"/>
+      </a><br/>
+      <sub>🔗 <a href="https://github.com/SrivarsanK/PranRakshak"><b>GitHub Repo</b></a></sub><br/>
+      <sub><b>Tags:</b> ISO C11 · ESP32-C3 · BLE Mesh · Python</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
       <a href="https://ridesuraksha.vercel.app/">
-        <img src="https://raw.githubusercontent.com/SrivarsanK/SrivarsanK/main/ridesuraksha.png" width="100%" alt="RideSuraksha - Parametric Income Insurance"/>
+        <img src="https://raw.githubusercontent.com/SrivarsanK/SrivarsanK/main/ridesuraksha.png" width="100%" alt="RideSuraksha Parametric Income Insurance"/>
       </a>
       <br/><br/>
       <b><a href="https://github.com/SrivarsanK/RideSuraksha">RideSuraksha</a></b><br/>
-      <sub>Parametric income insurance PWA for gig delivery workers with automated UPI disruption triggers & XGBoost risk pricing.</sub><br/><br/>
+      <sub>Parametric gig-worker income insurance PWA with automated UPI disruption payouts and XGBoost risk pricing.</sub><br/><br/>
       <a href="https://www.guidewire.com/resources/blog/developers/guidewire-devtrails-turns-a-university-hackathon-into-a-real-world-build">
-        <img src="https://img.shields.io/badge/HACKATHON-GUIDEWIRE%20DevTrails%20%7C%20Semi--Finalist-d97706?style=flat-square" alt="Hackathon"/>
+        <img src="https://img.shields.io/badge/HACKATHON-Guidewire%20DevTrails%20%7C%20Semi--Finalist-d97706?style=flat-square" alt="Guidewire DevTrails Semi-Finalist"/>
       </a><br/>
       <sub>🔗 <a href="https://github.com/SrivarsanK/RideSuraksha"><b>GitHub</b></a> · <a href="https://ridesuraksha.vercel.app/"><b>Live App</b></a></sub><br/>
       <sub><b>Tags:</b> Next.js · TypeScript · FastAPI · XGBoost</sub>
     </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <a href="https://github.com/SrivarsanK/SIH-inthack-2026">
+        <img src="https://raw.githubusercontent.com/SrivarsanK/SrivarsanK/main/yara.png?v=2" width="100%" alt="YARA Real-Time Public Transit Intelligence"/>
+      </a>
+      <br/><br/>
+      <b><a href="https://github.com/SrivarsanK/SIH-inthack-2026">YARA</a></b><br/>
+      <sub>Real-time Chennai MTC transit platform with FastAPI, MQTT, and Kalman Filtering over 60s GPS dropouts.</sub><br/><br/>
+      <a href="https://github.com/SrivarsanK/SIH-inthack-2026">
+        <img src="https://img.shields.io/badge/HACKATHON-SIH%202026-059669?style=flat-square" alt="Smart India Hackathon 2026"/>
+      </a><br/>
+      <sub>🔗 <a href="https://github.com/SrivarsanK/SIH-inthack-2026"><b>GitHub</b></a> · <a href="https://github.com/SrivarsanK/YARA-mobile"><b>Mobile App</b></a></sub><br/>
+      <sub><b>Tags:</b> FastAPI · MQTT · Kalman Filter · React Native</sub>
+    </td>
     <td align="center" width="33%" valign="top">
       <a href="https://github.com/SrivarsanK/aws_a4b">
-        <img src="https://placehold.co/600x320/161b22/58a6ff?text=Nexus+Solo" width="100%" alt="Nexus Solo - AI Creator Command Center"/>
+        <img src="https://raw.githubusercontent.com/SrivarsanK/SrivarsanK/main/nexussolo.png" width="100%" alt="Nexus Solo AI Creator Command Center"/>
       </a>
       <br/><br/>
       <b><a href="https://github.com/SrivarsanK/aws_a4b">Nexus Solo</a></b><br/>
-      <sub>5-agent LangGraph command center automating creator content, trend scouting, crisis & analytics across 10 Indian languages.</sub><br/><br/>
+      <sub>5-agent LangGraph platform automating creator content, trends, crisis, and analytics across 10 Indian languages.</sub><br/><br/>
       <a href="https://hack2skill.com/event/ai-for-bharat">
-        <img src="https://img.shields.io/badge/HACKATHON-AI%20for%20Bharat%20AWS%20%7C%20Semi--Finalist-d97706?style=flat-square" alt="Hackathon"/>
+        <img src="https://img.shields.io/badge/HACKATHON-AWS%20AI%20for%20Bharat%20%7C%20Semi--Finalist-d97706?style=flat-square" alt="AWS AI for Bharat Semi-Finalist"/>
       </a><br/>
       <sub>🔗 <a href="https://github.com/SrivarsanK/aws_a4b"><b>GitHub Repo</b></a></sub><br/>
       <sub><b>Tags:</b> Python · LangGraph · LLMs · AWS</sub>
     </td>
+    <td align="center" width="33%" valign="top">
+      <a href="https://bot.developerstudents.club">
+        <img src="https://raw.githubusercontent.com/SrivarsanK/SrivarsanK/main/dscbot.png" width="100%" alt="DSC SRM RMP Discord Bot"/>
+      </a>
+      <br/><br/>
+      <b><a href="https://github.com/SrivarsanK/discordbot">DSC Discord Bot</a></b><br/>
+      <sub>Community automation bot with 2-factor Tesseract OCR + LeetCode API verification, Lavalink, and dashboard.</sub><br/><br/>
+      <a href="https://github.com/SrivarsanK/discordbot">
+        <img src="https://img.shields.io/badge/OPEN%20SOURCE-164%20Stars%20%7C%20Production-4f46e5?style=flat-square" alt="Open Source Production Bot"/>
+      </a><br/>
+      <sub>🔗 <a href="https://github.com/SrivarsanK/discordbot"><b>GitHub</b></a> · <a href="https://bot.developerstudents.club"><b>Live Site</b></a></sub><br/>
+      <sub><b>Tags:</b> Node.js · discord.js · PostgreSQL · OCR</sub>
+    </td>
   </tr>
 </table>
-
-**Also shipped:**
-- **[PranRakshak](https://github.com/SrivarsanK/PranRakshak)** — Offline ESP32-C3 BLE Mesh + 1D-FVM Taylor-ADE mine gas-leak digital twin (`0.130m` median error, 43/43 tests) · *Vishwakarma Awards Stage 3*
-- **[DSC SRM RMP Discord Bot](https://github.com/SrivarsanK/discordbot)** (`★164` · [Live](https://bot.developerstudents.club)) — Community automation with 2-factor Tesseract OCR + LeetCode API verification & Lavalink
-- **[YARA](https://github.com/SrivarsanK/SIH-inthack-2026)** ([Mobile](https://github.com/SrivarsanK/YARA-mobile)) — SIH 2026 real-time transit intelligence (FastAPI, MQTT, Kalman Filtering over 60s GPS dropouts)
-- **[Portfolio & Rust/WASM OS](https://github.com/SrivarsanK/SrivarsanK.github.io)** ([Live](https://srivarsank.github.io/) · [Desktop](https://srivarsank.github.io/desktop/)) · **[autobuddy](https://github.com/SrivarsanK/autobuddy)** (Rust/Tokio self-healing daemon) · **[CAD-Mob](https://github.com/SrivarsanK/CAD-mob)** (Causal/Diffusion mobility AI) · **[OralGuard](https://github.com/SrivarsanK/OC-Detect)** (Explainable oral cancer XAI)
 
 ---
 
 ## 🏆 Achievements
 
-- **Stage 3 Qualifier** — Vishwakarma Awards 2026–27, *Maker Bhavan Foundation / IIT Hyderabad* (2026) ([PranRakshak](https://github.com/SrivarsanK/PranRakshak))
-- **Semi-Finalist** — Guidewire DEVTrails 2026, *Guidewire Software* (2026) ([RideSuraksha](https://github.com/SrivarsanK/RideSuraksha))
-- **Semi-Finalist** — AWS AI for Bharat Hackathon 2026, *Amazon Web Services & Hack2Skill* (2026) ([Nexus Solo](https://github.com/SrivarsanK/aws_a4b))
-- **4th Place** — OpenHack Hackathon (Open Day of IISc Bangalore), *Indian Institute of Science (IISc) Bangalore* (2025) ([OraCAN](https://github.com/SrivarsanK/oral-cancer))
-- **1st Place** — Design-A-Thon Hackathon, *dVerse Technologies, IITM Research Park* (2024) ([Design-A-Thon Winner](https://lnkd.in/p/g4Mq_xzf))
+- **Stage 3 Qualifier**, [Vishwakarma Awards 2026-27](https://www.vishwakarma-awards.org/) (2026) · [PranRakshak](https://github.com/SrivarsanK/PranRakshak)
+- **Semi-Finalist**, [Guidewire DEVTrails 2026](https://www.guidewire.com/resources/blog/developers/guidewire-devtrails-turns-a-university-hackathon-into-a-real-world-build) (2026) · [RideSuraksha](https://github.com/SrivarsanK/RideSuraksha)
+- **Semi-Finalist**, [AWS AI for Bharat Hackathon 2026](https://hack2skill.com/event/ai-for-bharat) (2026) · [Nexus Solo](https://github.com/SrivarsanK/aws_a4b)
+- **16th Place (Final Round)**, [IndiaAI Impact Gen-AI Hackathon 2025, CNI, IISc Bangalore](https://cni.iisc.ac.in/hackathons/gen-AI-2025/) (2025) · [UrjaBandhu](https://github.com/SrivarsanK/UrjaBandhu)
+- **4th Place (Final Round)**, [OpenHack Hackathon, IISc Bangalore](https://unstop.com/hackathons/openhack-2025-indian-institute-of-science-iisc-bangalore-1389475) (2025) · [OraCAN](https://github.com/SrivarsanK/oral-cancer)
+- **1st Place**, Design-A-Thon Hackathon, IITM Research Park (2024) · [Post](https://lnkd.in/p/g4Mq_xzf)
 
 ---
 
