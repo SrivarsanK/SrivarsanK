@@ -10,6 +10,7 @@
 - ⚡ Technical Lead at **DSC SRM IST Ramapuram** | Organizer, **[Hackcelerate](https://www.hackcelerate.org/)** (3,700+ participants)
 - 🎓 B.Tech AI, SRM Institute of Science & Technology (Ramapuram) | Class of 2028
 - 🌐 **[srivarsank.github.io](https://srivarsank.github.io/)** | 📍 Chennai, Tamil Nadu, India
+- ☕ Support my open-source work on **[Buy Me a Coffee](https://buymeacoffee.com/srivarsank)**
 
 ---
 
@@ -142,6 +143,8 @@
   <a href="https://x.com/KSrivarsan"><img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" /></a>
   &nbsp;&nbsp;
   <a href="https://www.instagram.com/srivarsankannan/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  &nbsp;&nbsp;
+  <a href="https://buymeacoffee.com/srivarsank"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Buy Me a Coffee" /></a>
 </p>
 
 <p align="center">
