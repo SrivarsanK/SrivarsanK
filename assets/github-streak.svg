@@ -1,42 +1,67 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none" role="img" aria-label="GitHub Contribution Streak for SrivarsanK">
   <title>GitHub Contribution Streak: 11,762 total, 33 day current streak, 33 day longest streak</title>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="495" y2="195" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0D253F"/>
-      <stop offset="100%" stop-color="#081729"/>
-    </linearGradient>
-    <linearGradient id="ring" x1="207" y1="32" x2="288" y2="113" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FF7A45"/>
-      <stop offset="100%" stop-color="#FF5722"/>
-    </linearGradient>
+    <pattern id="grid-streak" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#181B24" stroke-width="1"/>
+    </pattern>
     <style>
-      .num { font: 700 28px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-variant-numeric: tabular-nums; }
-      .lbl { font: 600 13px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; }
-      .sub { font: 500 11.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; }
+      .g-bar { font: 700 10px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.12em; }
+      .g-num { font: 700 26px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+      .g-lbl { font: 600 11.5px 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+      .g-key { font: 600 10px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.08em; }
+      .g-val { font: 700 13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+      .g-sub { font: 500 10.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .g-rnk { font: 800 30px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     </style>
   </defs>
 
-  <rect x="0.75" y="0.75" width="493.5" height="193.5" rx="10" fill="url(#bg)" stroke="#1E3A5F" stroke-width="1.5"/>
+  <!-- Carbon Obsidian Pixel OS Window Frame -->
+  <rect x="0.75" y="0.75" width="493.5" height="193.5" rx="4" fill="#090A0E" stroke="#2D313E" stroke-width="1.5"/>
+  <rect x="2" y="27" width="491" height="166" fill="url(#grid-streak)"/>
 
-  <line x1="165" y1="28" x2="165" y2="167" stroke="#1E3A5F" stroke-width="1.25"/>
-  <line x1="330" y1="28" x2="330" y2="167" stroke="#1E3A5F" stroke-width="1.25"/>
+  <!-- Titlebar -->
+  <path d="M 1.5 4 A 2.5 2.5 0 0 1 4 1.5 L 491 1.5 A 2.5 2.5 0 0 1 493.5 4 L 493.5 26 L 1.5 26 Z" fill="#161820"/>
+  <line x1="1.5" y1="26.5" x2="493.5" y2="26.5" stroke="#2A2D38" stroke-width="1"/>
+  <rect x="11" y="10" width="7" height="7" fill="#4ADE80"/>
+  <rect x="28.0" y="9" width="135.2" height="1" fill="#323644"/>
+  <rect x="331.8" y="9" width="119.2" height="1" fill="#323644"/>
+  <rect x="28.0" y="13" width="135.2" height="1" fill="#323644"/>
+  <rect x="331.8" y="13" width="119.2" height="1" fill="#323644"/>
+  <rect x="28.0" y="17" width="135.2" height="1" fill="#323644"/>
+  <rect x="331.8" y="17" width="119.2" height="1" fill="#323644"/>
+  <text x="247.5" y="17" text-anchor="middle" fill="#D4D8E2" class="g-bar">STREAK · SRIVARSANK</text>
+  <rect x="459" y="10" width="6" height="6" fill="#232632" stroke="#454A5C" stroke-width="1"/>
+  <rect x="469" y="10" width="6" height="6" fill="#232632" stroke="#454A5C" stroke-width="1"/>
+  <rect x="479" y="10" width="6" height="6" fill="#232632" stroke="#454A5C" stroke-width="1"/>
 
   <!-- Left: Total Contributions -->
-  <text x="82.5" y="84" text-anchor="middle" fill="#38BDF8" class="num">11,762</text>
-  <text x="82.5" y="114" text-anchor="middle" fill="#F8FAFC" class="lbl">Total Contributions</text>
-  <text x="82.5" y="138" text-anchor="middle" fill="#94A3B8" class="sub">Feb 15, 2025 - Present</text>
+  <text x="86" y="100" text-anchor="middle" fill="#F5F6F8" class="g-num">11,762</text>
+  <text x="86" y="124" text-anchor="middle" fill="#A1A6B3" class="g-key">CONTRIBUTIONS</text>
+  <text x="86" y="144" text-anchor="middle" fill="#6C7280" class="g-sub">Feb 15, 2025 - Present</text>
 
-  <!-- Center: Current Streak -->
-  <circle cx="247.5" cy="73" r="39" stroke="#1E3A5F" stroke-width="4.5" fill="none"/>
-  <circle cx="247.5" cy="73" r="39" stroke="url(#ring)" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="216 34" transform="rotate(-70 247.5 73)" fill="none"/>
-  <circle cx="247.5" cy="34" r="12" fill="#0B1F35"/>
-  <path d="M247.5 24.5C249.6 28.2 253.5 30.8 253.5 35.1C253.5 38.6 250.8 41.2 247.5 41.2C244.2 41.2 241.5 38.6 241.5 35.1C241.5 33.2 242.4 31.3 243.6 29.8C243.8 31.4 244.7 32.3 245.7 32.3C244.8 29.6 245.8 26.6 247.5 24.5Z" fill="#FF5722"/>
-  <text x="247.5" y="83" text-anchor="middle" fill="#F8FAFC" class="num">33</text>
-  <text x="247.5" y="136" text-anchor="middle" fill="#FF7043" class="lbl">Current Streak</text>
-  <text x="247.5" y="158" text-anchor="middle" fill="#94A3B8" class="sub">Nov 11 - Dec 13</text>
+  <!-- Center: Active Glide Canvas Selection Frame for Current Streak -->
+  <rect x="177" y="50" width="141" height="122" fill="#0D1119" fill-opacity="0.88" stroke="#38BDF8" stroke-width="1.25"/>
+  <rect x="174.5" y="47.5" width="5" height="5" fill="#F5F6F8" stroke="#38BDF8" stroke-width="1"/>
+  <rect x="315.5" y="47.5" width="5" height="5" fill="#F5F6F8" stroke="#38BDF8" stroke-width="1"/>
+  <rect x="174.5" y="169.5" width="5" height="5" fill="#F5F6F8" stroke="#38BDF8" stroke-width="1"/>
+  <rect x="315.5" y="169.5" width="5" height="5" fill="#F5F6F8" stroke="#38BDF8" stroke-width="1"/>
+  <rect x="177" y="33" width="84" height="13" fill="#38BDF8"/>
+  <text x="219" y="42.5" text-anchor="middle" fill="#050507" class="g-bar" style="font-size:8.5px;letter-spacing:0.08em;">STREAK · LIVE</text>
+  <!-- Crisp 8-bit pixel flame -->
+  <g transform="translate(240 60)" shape-rendering="crispEdges">
+    <rect x="6" y="0" width="3" height="3" fill="#F97316"/>
+    <rect x="3" y="3" width="9" height="3" fill="#F97316"/>
+    <rect x="0" y="6" width="15" height="6" fill="#F97316"/>
+    <rect x="3" y="12" width="9" height="3" fill="#F97316"/>
+    <rect x="6" y="6" width="3" height="6" fill="#FACC15"/>
+    <rect x="3" y="9" width="9" height="3" fill="#FACC15"/>
+  </g>
+  <text x="247.5" y="114" text-anchor="middle" fill="#38BDF8" class="g-num" style="font-size:32px;">33</text>
+  <text x="247.5" y="136" text-anchor="middle" fill="#F5F6F8" class="g-key">CURRENT STREAK</text>
+  <text x="247.5" y="156" text-anchor="middle" fill="#8E94A4" class="g-sub">Nov 11 - Dec 13</text>
 
   <!-- Right: Longest Streak -->
-  <text x="412.5" y="84" text-anchor="middle" fill="#38BDF8" class="num">33</text>
-  <text x="412.5" y="114" text-anchor="middle" fill="#F8FAFC" class="lbl">Longest Streak</text>
-  <text x="412.5" y="138" text-anchor="middle" fill="#94A3B8" class="sub">Nov 11 - Dec 13</text>
+  <text x="409" y="100" text-anchor="middle" fill="#4ADE80" class="g-num">33</text>
+  <text x="409" y="124" text-anchor="middle" fill="#A1A6B3" class="g-key">LONGEST STREAK</text>
+  <text x="409" y="144" text-anchor="middle" fill="#6C7280" class="g-sub">Nov 11 - Dec 13</text>
 </svg>

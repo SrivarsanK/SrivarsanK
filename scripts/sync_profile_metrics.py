@@ -279,6 +279,61 @@ def esc(text: str) -> str:
     )
 
 
+def glide_chrome(width: int, height: int, title: str, grid_id: str) -> str:
+    title_x = width / 2
+    title_half = len(title) * 3.7 + 14
+    left_stripe_x = 28
+    left_stripe_w = max(12, title_x - title_half - left_stripe_x)
+    right_stripe_x = title_x + title_half
+    right_stripe_end = width - 44
+    right_stripe_w = max(12, right_stripe_end - right_stripe_x)
+
+    stripes = []
+    for sy in (9, 13, 17):
+        stripes.append(f'  <rect x="{left_stripe_x:.1f}" y="{sy}" width="{left_stripe_w:.1f}" height="1" fill="#323644"/>')
+        stripes.append(f'  <rect x="{right_stripe_x:.1f}" y="{sy}" width="{right_stripe_w:.1f}" height="1" fill="#323644"/>')
+    stripes_svg = "\n".join(stripes)
+
+    return f"""  <defs>
+    <pattern id="{grid_id}" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#181B24" stroke-width="1"/>
+    </pattern>
+    <style>
+      .g-bar {{ font: 700 10px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.12em; }}
+      .g-num {{ font: 700 26px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }}
+      .g-lbl {{ font: 600 11.5px 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }}
+      .g-key {{ font: 600 10px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.08em; }}
+      .g-val {{ font: 700 13px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }}
+      .g-sub {{ font: 500 10.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }}
+      .g-rnk {{ font: 800 30px 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }}
+    </style>
+  </defs>
+
+  <!-- Carbon Obsidian Pixel OS Window Frame -->
+  <rect x="0.75" y="0.75" width="{width - 1.5}" height="{height - 1.5}" rx="4" fill="#090A0E" stroke="#2D313E" stroke-width="1.5"/>
+  <rect x="2" y="27" width="{width - 4}" height="{height - 29}" fill="url(#{grid_id})"/>
+
+  <!-- Titlebar -->
+  <path d="M 1.5 4 A 2.5 2.5 0 0 1 4 1.5 L {width - 4} 1.5 A 2.5 2.5 0 0 1 {width - 1.5} 4 L {width - 1.5} 26 L 1.5 26 Z" fill="#161820"/>
+  <line x1="1.5" y1="26.5" x2="{width - 1.5}" y2="26.5" stroke="#2A2D38" stroke-width="1"/>
+  <rect x="11" y="10" width="7" height="7" fill="#4ADE80"/>
+{stripes_svg}
+  <text x="{title_x:.1f}" y="17" text-anchor="middle" fill="#D4D8E2" class="g-bar">{esc(title)}</text>
+  <rect x="{width - 36}" y="10" width="6" height="6" fill="#232632" stroke="#454A5C" stroke-width="1"/>
+  <rect x="{width - 26}" y="10" width="6" height="6" fill="#232632" stroke="#454A5C" stroke-width="1"/>
+  <rect x="{width - 16}" y="10" width="6" height="6" fill="#232632" stroke="#454A5C" stroke-width="1"/>"""
+
+
+def selection_box(x: float, y: float, w: float, h: float, color: str = "#38BDF8") -> str:
+    return (
+        f'  <rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#0D1119" fill-opacity="0.88" stroke="{color}" stroke-width="1.25"/>\n'
+        f'  <rect x="{x - 2.5}" y="{y - 2.5}" width="5" height="5" fill="#F5F6F8" stroke="{color}" stroke-width="1"/>\n'
+        f'  <rect x="{x + w - 2.5}" y="{y - 2.5}" width="5" height="5" fill="#F5F6F8" stroke="{color}" stroke-width="1"/>\n'
+        f'  <rect x="{x - 2.5}" y="{y + h - 2.5}" width="5" height="5" fill="#F5F6F8" stroke="{color}" stroke-width="1"/>\n'
+        f'  <rect x="{x + w - 2.5}" y="{y + h - 2.5}" width="5" height="5" fill="#F5F6F8" stroke="{color}" stroke-width="1"/>'
+    )
+
+
 def render_streak_svg(m: dict) -> str:
     total_str = f"{m['totalContributions']:,}"
     since_str = f"{fmt_short_date(m['createdDate'], include_year=True)} - Present"
@@ -287,126 +342,100 @@ def render_streak_svg(m: dict) -> str:
     best_str = f"{m['longestStreak']:,}"
     best_range = fmt_range(m["longestStreakStart"], m["longestStreakEnd"])
 
+    chrome = glide_chrome(495, 195, f"STREAK · {USERNAME.upper()}", "grid-streak")
+    sel = selection_box(177, 50, 141, 122, "#38BDF8")
+
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none" role="img" aria-label="GitHub Contribution Streak for {USERNAME}">
   <title>GitHub Contribution Streak: {total_str} total, {cur_str} day current streak, {best_str} day longest streak</title>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="495" y2="195" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0D253F"/>
-      <stop offset="100%" stop-color="#081729"/>
-    </linearGradient>
-    <linearGradient id="ring" x1="207" y1="32" x2="288" y2="113" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FF7A45"/>
-      <stop offset="100%" stop-color="#FF5722"/>
-    </linearGradient>
-    <style>
-      .num {{ font: 700 28px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-variant-numeric: tabular-nums; }}
-      .lbl {{ font: 600 13px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; }}
-      .sub {{ font: 500 11.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; }}
-    </style>
-  </defs>
-
-  <rect x="0.75" y="0.75" width="493.5" height="193.5" rx="10" fill="url(#bg)" stroke="#1E3A5F" stroke-width="1.5"/>
-
-  <line x1="165" y1="28" x2="165" y2="167" stroke="#1E3A5F" stroke-width="1.25"/>
-  <line x1="330" y1="28" x2="330" y2="167" stroke="#1E3A5F" stroke-width="1.25"/>
+{chrome}
 
   <!-- Left: Total Contributions -->
-  <text x="82.5" y="84" text-anchor="middle" fill="#38BDF8" class="num">{esc(total_str)}</text>
-  <text x="82.5" y="114" text-anchor="middle" fill="#F8FAFC" class="lbl">Total Contributions</text>
-  <text x="82.5" y="138" text-anchor="middle" fill="#94A3B8" class="sub">{esc(since_str)}</text>
+  <text x="86" y="100" text-anchor="middle" fill="#F5F6F8" class="g-num">{esc(total_str)}</text>
+  <text x="86" y="124" text-anchor="middle" fill="#A1A6B3" class="g-key">CONTRIBUTIONS</text>
+  <text x="86" y="144" text-anchor="middle" fill="#6C7280" class="g-sub">{esc(since_str)}</text>
 
-  <!-- Center: Current Streak -->
-  <circle cx="247.5" cy="73" r="39" stroke="#1E3A5F" stroke-width="4.5" fill="none"/>
-  <circle cx="247.5" cy="73" r="39" stroke="url(#ring)" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="216 34" transform="rotate(-70 247.5 73)" fill="none"/>
-  <circle cx="247.5" cy="34" r="12" fill="#0B1F35"/>
-  <path d="M247.5 24.5C249.6 28.2 253.5 30.8 253.5 35.1C253.5 38.6 250.8 41.2 247.5 41.2C244.2 41.2 241.5 38.6 241.5 35.1C241.5 33.2 242.4 31.3 243.6 29.8C243.8 31.4 244.7 32.3 245.7 32.3C244.8 29.6 245.8 26.6 247.5 24.5Z" fill="#FF5722"/>
-  <text x="247.5" y="83" text-anchor="middle" fill="#F8FAFC" class="num">{esc(cur_str)}</text>
-  <text x="247.5" y="136" text-anchor="middle" fill="#FF7043" class="lbl">Current Streak</text>
-  <text x="247.5" y="158" text-anchor="middle" fill="#94A3B8" class="sub">{esc(cur_range)}</text>
+  <!-- Center: Active Glide Canvas Selection Frame for Current Streak -->
+{sel}
+  <rect x="177" y="33" width="84" height="13" fill="#38BDF8"/>
+  <text x="219" y="42.5" text-anchor="middle" fill="#050507" class="g-bar" style="font-size:8.5px;letter-spacing:0.08em;">STREAK · LIVE</text>
+  <!-- Crisp 8-bit pixel flame -->
+  <g transform="translate(240 60)" shape-rendering="crispEdges">
+    <rect x="6" y="0" width="3" height="3" fill="#F97316"/>
+    <rect x="3" y="3" width="9" height="3" fill="#F97316"/>
+    <rect x="0" y="6" width="15" height="6" fill="#F97316"/>
+    <rect x="3" y="12" width="9" height="3" fill="#F97316"/>
+    <rect x="6" y="6" width="3" height="6" fill="#FACC15"/>
+    <rect x="3" y="9" width="9" height="3" fill="#FACC15"/>
+  </g>
+  <text x="247.5" y="114" text-anchor="middle" fill="#38BDF8" class="g-num" style="font-size:32px;">{esc(cur_str)}</text>
+  <text x="247.5" y="136" text-anchor="middle" fill="#F5F6F8" class="g-key">CURRENT STREAK</text>
+  <text x="247.5" y="156" text-anchor="middle" fill="#8E94A4" class="g-sub">{esc(cur_range)}</text>
 
   <!-- Right: Longest Streak -->
-  <text x="412.5" y="84" text-anchor="middle" fill="#38BDF8" class="num">{esc(best_str)}</text>
-  <text x="412.5" y="114" text-anchor="middle" fill="#F8FAFC" class="lbl">Longest Streak</text>
-  <text x="412.5" y="138" text-anchor="middle" fill="#94A3B8" class="sub">{esc(best_range)}</text>
+  <text x="409" y="100" text-anchor="middle" fill="#4ADE80" class="g-num">{esc(best_str)}</text>
+  <text x="409" y="124" text-anchor="middle" fill="#A1A6B3" class="g-key">LONGEST STREAK</text>
+  <text x="409" y="144" text-anchor="middle" fill="#6C7280" class="g-sub">{esc(best_range)}</text>
 </svg>
 """
 
 
 def render_stats_svg(m: dict) -> str:
     rank, pct = compute_rank(m)
-    circumference = 2 * math.pi * 38
-    dash = round(circumference * pct, 1)
-    gap = round(circumference - dash, 1)
-
     rows = [
-        ("Total Stars Earned", f"{m['totalStars']:,}", "M8 1.5l1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.2 4.2 13.3l.7-4.3-3.1-3 4.3-.6z"),
-        ("Total Contributions", f"{m['totalContributions']:,}", "M8 2a6 6 0 100 12A6 6 0 008 2zm.7 3v3.3l2.3 1.4-.7 1.1-3-1.8V5h1.4z"),
-        ("Total Pull Requests", f"{m['totalPrs']:,}", "M4.5 3.5a1.5 1.5 0 100 3 1.5 1.5 0 000-3zm0 9a1.5 1.5 0 100 3 1.5 1.5 0 000-3zm7-9a1.5 1.5 0 100 3 1.5 1.5 0 000-3zM4.5 6.5v6M11.5 6.5v2.2c0 1.4-1.1 2.5-2.5 2.5H6"),
-        ("Public Repositories", f"{m['publicRepos']:,}", "M3 2.5h10a1 1 0 011 1v9a1 1 0 01-1 1H3a1 1 0 01-1-1v-9a1 1 0 011-1zm0 3h10M5.5 8h5"),
-        ("GitHub Followers", f"{m['followers']:,}", "M6 7.5a2.3 2.3 0 100-4.6 2.3 2.3 0 000 4.6zm4.6.5a1.8 1.8 0 100-3.6 1.8 1.8 0 000 3.6zM2 13c0-2 1.8-3.3 4-3.3s4 1.3 4 3.3m.5-2.8c1.7.2 3.2 1.2 3.2 2.8"),
+        ("Total Stars Earned", f"{m['totalStars']:,}", "#FACC15"),
+        ("Total Contributions", f"{m['totalContributions']:,}", "#4ADE80"),
+        ("Total Pull Requests", f"{m['totalPrs']:,}", "#38BDF8"),
+        ("Public Repositories", f"{m['publicRepos']:,}", "#A78BFA"),
+        ("GitHub Followers", f"{m['followers']:,}", "#FB923C"),
     ]
 
     row_svg = []
-    y0 = 60
-    for idx, (label, val, icon_path) in enumerate(rows):
-        y = y0 + idx * 26
-        is_stroke = idx >= 2
-        icon_el = (
-            f'<path d="{icon_path}" transform="translate(24 {y - 12})" stroke="#38BDF8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'
-            if is_stroke
-            else f'<path d="{icon_path}" transform="translate(24 {y - 12})" fill="#38BDF8"/>'
-        )
+    y0 = 56
+    for idx, (label, val, dot_color) in enumerate(rows):
+        y = y0 + idx * 27
         row_svg.append(
-            f'  {icon_el}\n'
-            f'  <text x="48" y="{y}" fill="#CBD5E1" class="lbl">{esc(label)}</text>\n'
-            f'  <text x="316" y="{y}" text-anchor="end" fill="#F8FAFC" class="val">{esc(val)}</text>'
+            f'  <rect x="20" y="{y - 9}" width="7" height="7" fill="{dot_color}" shape-rendering="crispEdges"/>\n'
+            f'  <text x="36" y="{y - 1}" fill="#C4C9D4" class="g-lbl">{esc(label)}</text>\n'
+            f'  <text x="312" y="{y - 1}" text-anchor="end" fill="#F5F6F8" class="g-val">{esc(val)}</text>'
         )
+        if idx < len(rows) - 1:
+            row_svg.append(f'  <line x1="20" y1="{y + 10}" x2="312" y2="{y + 10}" stroke="#1B1E28" stroke-width="1"/>')
 
     rows_joined = "\n".join(row_svg)
+    chrome = glide_chrome(467, 195, f"STATS · {USERNAME.upper()}", "grid-stats")
+    sel = selection_box(340, 56, 105, 96, "#38BDF8")
+    bar_fill_w = max(12, round(81 * pct))
+
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="467" height="195" viewBox="0 0 467 195" fill="none" role="img" aria-label="GitHub Stats for {USERNAME}">
   <title>GitHub Stats: {m['totalStars']} stars, {m['totalContributions']} contributions, {m['totalPrs']} PRs</title>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="467" y2="195" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0D253F"/>
-      <stop offset="100%" stop-color="#081729"/>
-    </linearGradient>
-    <linearGradient id="arc" x1="358" y1="62" x2="434" y2="138" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#FF5722"/>
-    </linearGradient>
-    <style>
-      .hdr {{ font: 700 16px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; letter-spacing: 0.01em; }}
-      .lbl {{ font: 600 13px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; }}
-      .val {{ font: 700 13.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-variant-numeric: tabular-nums; }}
-      .rnk {{ font: 800 24px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; }}
-      .sub {{ font: 600 10.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; letter-spacing: 0.06em; }}
-    </style>
-  </defs>
-
-  <rect x="0.75" y="0.75" width="465.5" height="193.5" rx="10" fill="url(#bg)" stroke="#1E3A5F" stroke-width="1.5"/>
-  <text x="24" y="33" fill="#38BDF8" class="hdr">{USERNAME} · GitHub Stats</text>
+{chrome}
 
 {rows_joined}
 
-  <!-- Right Rank Gauge -->
-  <circle cx="396" cy="102" r="38" stroke="#1E3A5F" stroke-width="6" fill="none"/>
-  <circle cx="396" cy="102" r="38" stroke="url(#arc)" stroke-width="6" stroke-linecap="round" stroke-dasharray="{dash} {gap}" transform="rotate(-90 396 102)" fill="none"/>
-  <text x="396" y="109" text-anchor="middle" fill="#F8FAFC" class="rnk">{esc(rank)}</text>
-  <text x="396" y="160" text-anchor="middle" fill="#94A3B8" class="sub">LIVE SYNC</text>
+  <!-- Right: Glide Canvas Selection Box for Rank -->
+{sel}
+  <rect x="340" y="39" width="60" height="13" fill="#38BDF8"/>
+  <text x="370" y="48.5" text-anchor="middle" fill="#050507" class="g-bar" style="font-size:8.5px;letter-spacing:0.08em;">RANK · AST</text>
+  <text x="392.5" y="106" text-anchor="middle" fill="#F5F6F8" class="g-rnk">{esc(rank)}</text>
+  <rect x="352" y="122" width="81" height="5" fill="#1C202B"/>
+  <rect x="352" y="122" width="{bar_fill_w}" height="5" fill="#4ADE80"/>
+  <text x="392.5" y="143" text-anchor="middle" fill="#8E94A4" class="g-key" style="font-size:9px;">AUTO SYNC 6H</text>
+  <rect x="358" y="164" width="6" height="6" fill="#4ADE80" shape-rendering="crispEdges"/>
+  <text x="370" y="170" fill="#9AA0AE" class="g-key" style="font-size:9px;">VERIFIED</text>
 </svg>
 """
 
 
 def render_langs_svg(m: dict) -> str:
     langs = m["topLanguages"]
-    radius = 42.0
+    radius = 40.0
     circumference = 2 * math.pi * radius
-    cx, cy = 276, 108
+    cx, cy = 276, 112
 
     arcs = []
     legend = []
     offset = 0.0
-    y0 = 62
+    y0 = 58
     for idx, item in enumerate(langs):
         pct = float(item["pct"])
         seg = circumference * (pct / 100.0)
@@ -417,45 +446,36 @@ def render_langs_svg(m: dict) -> str:
         if seg > 0.5:
             arcs.append(
                 f'  <circle cx="{cx}" cy="{cy}" r="{radius:.0f}" fill="none" stroke="{color}" '
-                f'stroke-width="15" stroke-dasharray="{seg:.2f} {circumference:.2f}" '
+                f'stroke-width="14" stroke-dasharray="{seg:.2f} {circumference:.2f}" '
                 f'stroke-dashoffset="{-offset:.2f}" transform="rotate(-90 {cx} {cy})"/>'
             )
             offset += seg
 
-        y = y0 + idx * 25
+        y = y0 + idx * 26
         legend.append(
-            f'  <circle cx="28" cy="{y - 4}" r="4.5" fill="{color}"/>\n'
-            f'  <text x="41" y="{y}" fill="#E2E8F0" class="lbl">{esc(short_name)}</text>\n'
-            f'  <text x="196" y="{y}" text-anchor="end" fill="#94A3B8" class="val">{pct:.1f}%</text>'
+            f'  <rect x="18" y="{y - 8}" width="7" height="7" fill="{color}" shape-rendering="crispEdges"/>\n'
+            f'  <text x="33" y="{y - 1}" fill="#E4E7EE" class="g-lbl">{esc(short_name)}</text>\n'
+            f'  <text x="196" y="{y - 1}" text-anchor="end" fill="#8E94A4" class="g-val" style="font-size:11.5px;">{pct:.1f}%</text>'
         )
+        if idx < len(langs) - 1:
+            legend.append(f'  <line x1="18" y1="{y + 9}" x2="196" y2="{y + 9}" stroke="#1B1E28" stroke-width="1"/>')
 
     arcs_joined = "\n".join(arcs)
     legend_joined = "\n".join(legend)
+    chrome = glide_chrome(350, 195, "LANGS · TOP 5", "grid-langs")
+
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="350" height="195" viewBox="0 0 350 195" fill="none" role="img" aria-label="Top Languages for {USERNAME}">
   <title>Top Languages: {', '.join(f"{l['name']} {l['pct']}%" for l in langs)}</title>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="350" y2="195" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0D253F"/>
-      <stop offset="100%" stop-color="#081729"/>
-    </linearGradient>
-    <style>
-      .hdr {{ font: 700 16px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; letter-spacing: 0.01em; }}
-      .lbl {{ font: 600 12.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; }}
-      .val {{ font: 600 12px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-variant-numeric: tabular-nums; }}
-      .mid {{ font: 700 12px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; }}
-      .sub {{ font: 600 9.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; letter-spacing: 0.06em; }}
-    </style>
-  </defs>
-
-  <rect x="0.75" y="0.75" width="348.5" height="193.5" rx="10" fill="url(#bg)" stroke="#1E3A5F" stroke-width="1.5"/>
-  <text x="24" y="33" fill="#38BDF8" class="hdr">Top Languages</text>
+{chrome}
 
 {legend_joined}
 
-  <circle cx="{cx}" cy="{cy}" r="{radius:.0f}" fill="none" stroke="#1E3A5F" stroke-width="15"/>
+  <!-- Crisp Donut Ring -->
+  <circle cx="{cx}" cy="{cy}" r="{radius:.0f}" fill="none" stroke="#181B24" stroke-width="14"/>
 {arcs_joined}
-  <text x="{cx}" y="{cy - 1}" text-anchor="middle" fill="#F8FAFC" class="mid">TOP 5</text>
-  <text x="{cx}" y="{cy + 13}" text-anchor="middle" fill="#94A3B8" class="sub">BY BYTES</text>
+  <circle cx="{cx}" cy="{cy}" r="28" fill="#090A0E" stroke="#272930" stroke-width="1"/>
+  <text x="{cx}" y="{cy - 1}" text-anchor="middle" fill="#F5F6F8" class="g-key" style="font-size:10.5px;">TOP 5</text>
+  <text x="{cx}" y="{cy + 12}" text-anchor="middle" fill="#6C7280" class="g-key" style="font-size:8px;">BY BYTES</text>
 </svg>
 """
 
