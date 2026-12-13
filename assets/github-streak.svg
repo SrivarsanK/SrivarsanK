@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none" role="img" aria-label="GitHub Contribution Streak for SrivarsanK">
+  <title>GitHub Contribution Streak: 11,758 total, 33 day current streak, 33 day longest streak</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="495" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D253F"/>
+      <stop offset="100%" stop-color="#081729"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="207" y1="32" x2="288" y2="113" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF7A45"/>
+      <stop offset="100%" stop-color="#FF5722"/>
+    </linearGradient>
+    <style>
+      .num { font: 700 28px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-variant-numeric: tabular-nums; }
+      .lbl { font: 600 13px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; }
+      .sub { font: 500 11.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="493.5" height="193.5" rx="10" fill="url(#bg)" stroke="#1E3A5F" stroke-width="1.5"/>
+
+  <line x1="165" y1="28" x2="165" y2="167" stroke="#1E3A5F" stroke-width="1.25"/>
+  <line x1="330" y1="28" x2="330" y2="167" stroke="#1E3A5F" stroke-width="1.25"/>
+
+  <!-- Left: Total Contributions -->
+  <text x="82.5" y="84" text-anchor="middle" fill="#38BDF8" class="num">11,758</text>
+  <text x="82.5" y="114" text-anchor="middle" fill="#F8FAFC" class="lbl">Total Contributions</text>
+  <text x="82.5" y="138" text-anchor="middle" fill="#94A3B8" class="sub">Feb 15, 2025 - Present</text>
+
+  <!-- Center: Current Streak -->
+  <circle cx="247.5" cy="73" r="39" stroke="#1E3A5F" stroke-width="4.5" fill="none"/>
+  <circle cx="247.5" cy="73" r="39" stroke="url(#ring)" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="216 34" transform="rotate(-70 247.5 73)" fill="none"/>
+  <circle cx="247.5" cy="34" r="12" fill="#0B1F35"/>
+  <path d="M247.5 24.5C249.6 28.2 253.5 30.8 253.5 35.1C253.5 38.6 250.8 41.2 247.5 41.2C244.2 41.2 241.5 38.6 241.5 35.1C241.5 33.2 242.4 31.3 243.6 29.8C243.8 31.4 244.7 32.3 245.7 32.3C244.8 29.6 245.8 26.6 247.5 24.5Z" fill="#FF5722"/>
+  <text x="247.5" y="83" text-anchor="middle" fill="#F8FAFC" class="num">33</text>
+  <text x="247.5" y="136" text-anchor="middle" fill="#FF7043" class="lbl">Current Streak</text>
+  <text x="247.5" y="158" text-anchor="middle" fill="#94A3B8" class="sub">Nov 11 - Dec 13</text>
+
+  <!-- Right: Longest Streak -->
+  <text x="412.5" y="84" text-anchor="middle" fill="#38BDF8" class="num">33</text>
+  <text x="412.5" y="114" text-anchor="middle" fill="#F8FAFC" class="lbl">Longest Streak</text>
+  <text x="412.5" y="138" text-anchor="middle" fill="#94A3B8" class="sub">Nov 11 - Dec 13</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="195" viewBox="0 0 350 195" fill="none" role="img" aria-label="Top Languages for SrivarsanK">
+  <title>Top Languages: TypeScript 44.9%, JavaScript 38.9%, Python 7.5%, Jupyter Notebook 6.3%, Dart 2.4%</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="350" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D253F"/>
+      <stop offset="100%" stop-color="#081729"/>
+    </linearGradient>
+    <style>
+      .hdr { font: 700 16px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; letter-spacing: 0.01em; }
+      .lbl { font: 600 12.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; }
+      .val { font: 600 12px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; font-variant-numeric: tabular-nums; }
+      .mid { font: 700 12px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; }
+      .sub { font: 600 9.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, sans-serif; letter-spacing: 0.06em; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="348.5" height="193.5" rx="10" fill="url(#bg)" stroke="#1E3A5F" stroke-width="1.5"/>
+  <text x="24" y="33" fill="#38BDF8" class="hdr">Top Languages</text>
+
+  <circle cx="28" cy="58" r="4.5" fill="#3178c6"/>
+  <text x="41" y="62" fill="#E2E8F0" class="lbl">TypeScript</text>
+  <text x="196" y="62" text-anchor="end" fill="#94A3B8" class="val">44.9%</text>
+  <circle cx="28" cy="83" r="4.5" fill="#f1e05a"/>
+  <text x="41" y="87" fill="#E2E8F0" class="lbl">JavaScript</text>
+  <text x="196" y="87" text-anchor="end" fill="#94A3B8" class="val">38.9%</text>
+  <circle cx="28" cy="108" r="4.5" fill="#3572A5"/>
+  <text x="41" y="112" fill="#E2E8F0" class="lbl">Python</text>
+  <text x="196" y="112" text-anchor="end" fill="#94A3B8" class="val">7.5%</text>
+  <circle cx="28" cy="133" r="4.5" fill="#DA5B0B"/>
+  <text x="41" y="137" fill="#E2E8F0" class="lbl">Jupyter</text>
+  <text x="196" y="137" text-anchor="end" fill="#94A3B8" class="val">6.3%</text>
+  <circle cx="28" cy="158" r="4.5" fill="#00B4AB"/>
+  <text x="41" y="162" fill="#E2E8F0" class="lbl">Dart</text>
+  <text x="196" y="162" text-anchor="end" fill="#94A3B8" class="val">2.4%</text>
+
+  <circle cx="276" cy="108" r="42" fill="none" stroke="#1E3A5F" stroke-width="15"/>
+  <circle cx="276" cy="108" r="42" fill="none" stroke="#3178c6" stroke-width="15" stroke-dasharray="118.49 263.89" stroke-dashoffset="-0.00" transform="rotate(-90 276 108)"/>
+  <circle cx="276" cy="108" r="42" fill="none" stroke="#f1e05a" stroke-width="15" stroke-dasharray="102.65 263.89" stroke-dashoffset="-118.49" transform="rotate(-90 276 108)"/>
+  <circle cx="276" cy="108" r="42" fill="none" stroke="#3572A5" stroke-width="15" stroke-dasharray="19.79 263.89" stroke-dashoffset="-221.14" transform="rotate(-90 276 108)"/>
+  <circle cx="276" cy="108" r="42" fill="none" stroke="#DA5B0B" stroke-width="15" stroke-dasharray="16.63 263.89" stroke-dashoffset="-240.94" transform="rotate(-90 276 108)"/>
+  <circle cx="276" cy="108" r="42" fill="none" stroke="#00B4AB" stroke-width="15" stroke-dasharray="6.33 263.89" stroke-dashoffset="-257.56" transform="rotate(-90 276 108)"/>
+  <text x="276" y="107" text-anchor="middle" fill="#F8FAFC" class="mid">TOP 5</text>
+  <text x="276" y="121" text-anchor="middle" fill="#94A3B8" class="sub">BY BYTES</text>
+</svg>
