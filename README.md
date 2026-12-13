@@ -146,7 +146,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.buymeacoffee.com/srivarsank"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=srivarsank&button_colour=0D253F&font_colour=F8FAFC&font_family=Lato&outline_colour=38BDF8&coffee_colour=FFDD00" alt="Buy me a coffee" height="44" /></a>
+  <a href="https://www.buymeacoffee.com/srivarsank"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=srivarsank&button_colour=0E0F12&font_colour=F5F6F8&font_family=Lato&outline_colour=38BDF8&coffee_colour=FFDD00" alt="Buy me a coffee" height="44" /></a>
 </p>
 
 <p align="center">
