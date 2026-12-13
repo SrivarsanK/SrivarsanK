@@ -6,7 +6,7 @@
 
 **`AI, Systems & Full-Stack Developer`** | Building dev tools, AI systems, and embedded digital twins.
 
-- 🌟 Building **[Glide](https://github.com/SrivarsanK/Glide)** (`230★`, `2,868+ npm`) and **[PranRakshak](https://github.com/SrivarsanK/PranRakshak)** (Vishwakarma Awards Stage 3)
+- 🌟 Building **[Glide](https://github.com/SrivarsanK/Glide)** (<!-- METRIC:GLIDE_INLINE:START -->`232★`, `2,921+ npm`<!-- METRIC:GLIDE_INLINE:END -->) and **[PranRakshak](https://github.com/SrivarsanK/PranRakshak)** (Vishwakarma Awards Stage 3)
 - ⚡ Technical Lead at **DSC SRM IST Ramapuram** | Organizer, **[Hackcelerate](https://www.hackcelerate.org/)** (3,700+ participants)
 - 🎓 B.Tech AI, SRM Institute of Science & Technology (Ramapuram) | Class of 2028
 - 🌐 **[srivarsank.github.io](https://srivarsank.github.io/)** | 📍 Chennai, Tamil Nadu, India
@@ -34,9 +34,9 @@
       <b><a href="https://github.com/SrivarsanK/Glide">Glide</a></b><br/>
       <sub>Local-first visual editor for React, Vue, Svelte & Astro with atomic AST write-back and 18 MCP tools.</sub><br/><br/>
       <a href="https://github.com/SrivarsanK/Glide">
-        <img src="https://img.shields.io/badge/OPEN%20SOURCE-230%20Stars%20%7C%20v3.1-dc2626?style=flat-square" alt="Open Source"/>
+        <!-- METRIC:GLIDE_BADGE:START --><img src="https://img.shields.io/badge/OPEN%20SOURCE-232%20Stars%20%7C%20v3.1.1-dc2626?style=flat-square" alt="Open Source"/><!-- METRIC:GLIDE_BADGE:END -->
       </a><br/>
-      <sub>🔗 <a href="https://github.com/SrivarsanK/Glide"><b>GitHub</b></a> · <a href="https://www.glidesrc.com/"><b>glidesrc.com</b></a> · <a href="https://www.npmjs.com/package/@srivarsank/glide"><b>npm (2,868+)</b></a></sub><br/>
+      <sub>🔗 <a href="https://github.com/SrivarsanK/Glide"><b>GitHub</b></a> · <a href="https://www.glidesrc.com/"><b>glidesrc.com</b></a> · <a href="https://www.npmjs.com/package/@srivarsank/glide"><b><!-- METRIC:GLIDE_NPM:START -->npm (2,921+)<!-- METRIC:GLIDE_NPM:END --></b></a></sub><br/>
       <sub><b>Tags:</b> TypeScript · AST · Vite · MCP</sub>
     </td>
     <td align="center" width="33%" valign="top">
@@ -101,7 +101,7 @@
       <b><a href="https://github.com/SrivarsanK/discordbot">DSC Discord Bot</a></b><br/>
       <sub>Community automation bot with 2-factor Tesseract OCR + LeetCode API verification, Lavalink, and dashboard.</sub><br/><br/>
       <a href="https://github.com/SrivarsanK/discordbot">
-        <img src="https://img.shields.io/badge/OPEN%20SOURCE-164%20Stars%20%7C%20Production-4f46e5?style=flat-square" alt="Open Source Production Bot"/>
+        <!-- METRIC:DSCBOT_BADGE:START --><img src="https://img.shields.io/badge/OPEN%20SOURCE-168%20Stars%20%7C%20Production-4f46e5?style=flat-square" alt="Open Source Production Bot"/><!-- METRIC:DSCBOT_BADGE:END -->
       </a><br/>
       <sub>🔗 <a href="https://github.com/SrivarsanK/discordbot"><b>GitHub</b></a> · <a href="https://bot.developerstudents.club"><b>Live Site</b></a></sub><br/>
       <sub><b>Tags:</b> Node.js · discord.js · PostgreSQL · OCR</sub>
@@ -125,10 +125,10 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=SrivarsanK&theme=transparent&fire=FF5722&ring=FF5722&currStreakNum=FF5722&currStreakLabel=FF5722" alt="GitHub Streak" height="180" /></a>
+  <a href="https://github.com/SrivarsanK"><img src="assets/github-streak.svg" alt="GitHub Contribution Streak" height="180" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/SrivarsanK"><img src="https://github-stats-extended.vercel.app/api?username=SrivarsanK&rank_icon=github&custom_title=%20&show_icons=true&include_all_commits=true&theme=blue_navy" alt="GitHub Stats" height="180" /></a>&nbsp;<a href="https://github.com/SrivarsanK"><img src="https://github-stats-extended.vercel.app/api/top-langs?username=SrivarsanK&layout=donut&langs_count=5&theme=blue_navy" alt="Top Languages" height="180" /></a>
+  <a href="https://github.com/SrivarsanK"><img src="assets/github-stats.svg" alt="GitHub Stats" height="180" /></a>&nbsp;<a href="https://github.com/SrivarsanK"><img src="assets/top-langs.svg" alt="Top Languages" height="180" /></a>
 </p>
 
 ---
@@ -143,12 +143,14 @@
   <a href="https://x.com/KSrivarsan"><img src="https://img.shields.io/badge/X%20(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" alt="X (Twitter)" /></a>
   &nbsp;&nbsp;
   <a href="https://www.instagram.com/srivarsankannan/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  &nbsp;&nbsp;
-  <a href="https://buymeacoffee.com/srivarsank"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="Buy Me a Coffee" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.buymeacoffee.com/srivarsank"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&emoji=&slug=srivarsank&button_colour=0D253F&font_colour=F8FAFC&font_family=Lato&outline_colour=38BDF8&coffee_colour=FFDD00" alt="Buy me a coffee" height="44" /></a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=SrivarsanK&abbreviated=true&style=flat&color=green" alt="Profile Views" />
 </p>
 
-<!-- Synced from Obsidian Personal Knowledge Base on 2026-12-13 -->
+<!-- Auto-synced every 6 hours via .github/workflows/sync-metrics.yml -->
