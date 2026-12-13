@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none" role="img" aria-label="GitHub Contribution Streak for SrivarsanK">
-  <title>GitHub Contribution Streak: 11,758 total, 33 day current streak, 33 day longest streak</title>
+  <title>GitHub Contribution Streak: 11,762 total, 33 day current streak, 33 day longest streak</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="495" y2="195" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0D253F"/>
@@ -22,7 +22,7 @@
   <line x1="330" y1="28" x2="330" y2="167" stroke="#1E3A5F" stroke-width="1.25"/>
 
   <!-- Left: Total Contributions -->
-  <text x="82.5" y="84" text-anchor="middle" fill="#38BDF8" class="num">11,758</text>
+  <text x="82.5" y="84" text-anchor="middle" fill="#38BDF8" class="num">11,762</text>
   <text x="82.5" y="114" text-anchor="middle" fill="#F8FAFC" class="lbl">Total Contributions</text>
   <text x="82.5" y="138" text-anchor="middle" fill="#94A3B8" class="sub">Feb 15, 2025 - Present</text>
 

@@ -6,9 +6,9 @@
   "ownStars": 408,
   "glideStars": 232,
   "botStars": 168,
-  "totalPrs": 1238,
-  "totalIssues": 19,
-  "totalContributions": 11758,
+  "totalPrs": 93,
+  "totalIssues": 17,
+  "totalContributions": 11762,
   "currentStreak": 33,
   "currentStreakStart": "2026-11-11",
   "currentStreakEnd": "2026-12-13",
@@ -18,7 +18,7 @@
   "topLanguages": [
     {
       "name": "TypeScript",
-      "pct": 44.9,
+      "pct": 44.8,
       "color": "#3178c6"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "name": "Python",
-      "pct": 7.5,
+      "pct": 7.6,
       "color": "#3572A5"
     },
     {
