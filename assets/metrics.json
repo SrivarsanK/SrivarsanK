@@ -1,14 +1,14 @@
 {
   "createdDate": "2025-02-15",
   "followers": 52,
-  "publicRepos": 61,
-  "totalStars": 630,
-  "ownStars": 411,
-  "glideStars": 235,
-  "botStars": 168,
-  "totalPrs": 93,
-  "totalIssues": 17,
-  "totalContributions": 11943,
+  "publicRepos": 62,
+  "totalStars": 638,
+  "ownStars": 416,
+  "glideStars": 240,
+  "botStars": 171,
+  "totalPrs": 94,
+  "totalIssues": 34,
+  "totalContributions": 11974,
   "currentStreak": 34,
   "currentStreakStart": "2026-11-11",
   "currentStreakEnd": "2026-12-14",
@@ -18,30 +18,30 @@
   "topLanguages": [
     {
       "name": "TypeScript",
-      "pct": 44.9,
+      "pct": 45.8,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "pct": 38.8,
+      "pct": 38.0,
       "color": "#f1e05a"
     },
     {
       "name": "Python",
-      "pct": 7.6,
+      "pct": 7.5,
       "color": "#3572A5"
     },
     {
       "name": "Jupyter Notebook",
-      "pct": 6.2,
+      "pct": 6.1,
       "color": "#DA5B0B"
     },
     {
-      "name": "Dart",
-      "pct": 2.4,
-      "color": "#00B4AB"
+      "name": "CSS",
+      "pct": 2.5,
+      "color": "#663399"
     }
   ],
   "glideVersion": "v3.1.1",
-  "glideNpmDownloads": 2921
+  "glideNpmDownloads": 2942
 }
