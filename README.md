@@ -6,7 +6,7 @@
 
 **`AI, Systems & Full-Stack Developer`** | Building dev tools, AI systems, and embedded digital twins.
 
-- 🌟 Building **[Glide](https://github.com/SrivarsanK/Glide)** (<!-- METRIC:GLIDE_INLINE:START -->`244★`, `3,042+ npm`<!-- METRIC:GLIDE_INLINE:END -->) and **[PranRakshak](https://github.com/SrivarsanK/PranRakshak)** (Vishwakarma Awards Stage 3)
+- 🌟 Building **[Glide](https://github.com/SrivarsanK/Glide)** (<!-- METRIC:GLIDE_INLINE:START -->`248★`, `3,128+ npm`<!-- METRIC:GLIDE_INLINE:END -->) and **[PranRakshak](https://github.com/SrivarsanK/PranRakshak)** (Vishwakarma Awards Stage 3)
 - ⚡ Technical Lead at **DSC SRM IST Ramapuram** | Organizer, **[Hackcelerate](https://www.hackcelerate.org/)** (3,700+ participants)
 - 🎓 B.Tech AI, SRM Institute of Science & Technology (Ramapuram) | Class of 2028
 - 🌐 **[srivarsank.github.io](https://srivarsank.github.io/)** | 📍 Chennai, Tamil Nadu, India
@@ -34,9 +34,9 @@
       <b><a href="https://github.com/SrivarsanK/Glide">Glide</a></b><br/>
       <sub>Local-first visual editor for React, Vue, Svelte & Astro with atomic AST write-back and 18 MCP tools.</sub><br/><br/>
       <a href="https://github.com/SrivarsanK/Glide">
-        <!-- METRIC:GLIDE_BADGE:START --><img src="https://img.shields.io/badge/OPEN%20SOURCE-244%20Stars%20%7C%20v3.1.1-dc2626?style=flat-square" alt="Open Source"/><!-- METRIC:GLIDE_BADGE:END -->
+        <!-- METRIC:GLIDE_BADGE:START --><img src="https://img.shields.io/badge/OPEN%20SOURCE-248%20Stars%20%7C%20v3.1.1-dc2626?style=flat-square" alt="Open Source"/><!-- METRIC:GLIDE_BADGE:END -->
       </a><br/>
-      <sub>🔗 <a href="https://github.com/SrivarsanK/Glide"><b>GitHub</b></a> · <a href="https://www.glidesrc.com/"><b>glidesrc.com</b></a> · <a href="https://www.npmjs.com/package/@srivarsank/glide"><b><!-- METRIC:GLIDE_NPM:START -->npm (3,042+)<!-- METRIC:GLIDE_NPM:END --></b></a></sub><br/>
+      <sub>🔗 <a href="https://github.com/SrivarsanK/Glide"><b>GitHub</b></a> · <a href="https://www.glidesrc.com/"><b>glidesrc.com</b></a> · <a href="https://www.npmjs.com/package/@srivarsank/glide"><b><!-- METRIC:GLIDE_NPM:START -->npm (3,128+)<!-- METRIC:GLIDE_NPM:END --></b></a></sub><br/>
       <sub><b>Tags:</b> TypeScript · AST · Vite · MCP</sub>
     </td>
     <td align="center" width="33%" valign="top">
@@ -101,7 +101,7 @@
       <b><a href="https://github.com/SrivarsanK/discordbot">DSC Discord Bot</a></b><br/>
       <sub>Community automation bot with 2-factor Tesseract OCR + LeetCode API verification, Lavalink, and dashboard.</sub><br/><br/>
       <a href="https://github.com/SrivarsanK/discordbot">
-        <!-- METRIC:DSCBOT_BADGE:START --><img src="https://img.shields.io/badge/OPEN%20SOURCE-176%20Stars%20%7C%20Production-4f46e5?style=flat-square" alt="Open Source Production Bot"/><!-- METRIC:DSCBOT_BADGE:END -->
+        <!-- METRIC:DSCBOT_BADGE:START --><img src="https://img.shields.io/badge/OPEN%20SOURCE-178%20Stars%20%7C%20Production-4f46e5?style=flat-square" alt="Open Source Production Bot"/><!-- METRIC:DSCBOT_BADGE:END -->
       </a><br/>
       <sub>🔗 <a href="https://github.com/SrivarsanK/discordbot"><b>GitHub</b></a> · <a href="https://bot.developerstudents.club"><b>Live Site</b></a></sub><br/>
       <sub><b>Tags:</b> Node.js · discord.js · PostgreSQL · OCR</sub>
