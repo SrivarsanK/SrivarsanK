@@ -1,14 +1,14 @@
 {
   "createdDate": "2025-02-15",
-  "followers": 51,
-  "publicRepos": 63,
-  "totalStars": 631,
-  "ownStars": 400,
-  "glideStars": 250,
+  "followers": 52,
+  "publicRepos": 65,
+  "totalStars": 633,
+  "ownStars": 402,
+  "glideStars": 252,
   "botStars": 180,
-  "totalPrs": 117,
-  "totalIssues": 53,
-  "totalContributions": 12568,
+  "totalPrs": 120,
+  "totalIssues": 60,
+  "totalContributions": 12752,
   "currentStreak": 37,
   "currentStreakStart": "2026-11-11",
   "currentStreakEnd": "2026-12-17",
@@ -18,12 +18,12 @@
   "topLanguages": [
     {
       "name": "TypeScript",
-      "pct": 44.1,
+      "pct": 44.3,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "pct": 39.5,
+      "pct": 39.4,
       "color": "#f1e05a"
     },
     {
