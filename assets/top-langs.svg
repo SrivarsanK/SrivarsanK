@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="350" height="195" viewBox="0 0 350 195" fill="none" role="img" aria-label="Top Languages for SrivarsanK">
-  <title>Top Languages: TypeScript 44.8%, JavaScript 39.0%, Python 7.5%, Jupyter Notebook 6.2%, CSS 2.5%</title>
+  <title>Top Languages: TypeScript 44.9%, JavaScript 38.9%, Python 7.5%, Jupyter Notebook 6.2%, CSS 2.5%</title>
   <defs>
     <pattern id="grid-langs" width="16" height="16" patternUnits="userSpaceOnUse">
       <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#181B24" stroke-width="1"/>
@@ -36,11 +36,11 @@
 
   <rect x="18" y="50" width="7" height="7" fill="#3178c6" shape-rendering="crispEdges"/>
   <text x="33" y="57" fill="#E4E7EE" class="g-lbl">TypeScript</text>
-  <text x="196" y="57" text-anchor="end" fill="#8E94A4" class="g-val" style="font-size:11.5px;">44.8%</text>
+  <text x="196" y="57" text-anchor="end" fill="#8E94A4" class="g-val" style="font-size:11.5px;">44.9%</text>
   <line x1="18" y1="67" x2="196" y2="67" stroke="#1B1E28" stroke-width="1"/>
   <rect x="18" y="76" width="7" height="7" fill="#f1e05a" shape-rendering="crispEdges"/>
   <text x="33" y="83" fill="#E4E7EE" class="g-lbl">JavaScript</text>
-  <text x="196" y="83" text-anchor="end" fill="#8E94A4" class="g-val" style="font-size:11.5px;">39.0%</text>
+  <text x="196" y="83" text-anchor="end" fill="#8E94A4" class="g-val" style="font-size:11.5px;">38.9%</text>
   <line x1="18" y1="93" x2="196" y2="93" stroke="#1B1E28" stroke-width="1"/>
   <rect x="18" y="102" width="7" height="7" fill="#3572A5" shape-rendering="crispEdges"/>
   <text x="33" y="109" fill="#E4E7EE" class="g-lbl">Python</text>
@@ -56,8 +56,8 @@
 
   <!-- Crisp Donut Ring -->
   <circle cx="276" cy="112" r="40" fill="none" stroke="#181B24" stroke-width="14"/>
-  <circle cx="276" cy="112" r="40" fill="none" stroke="#3178c6" stroke-width="14" stroke-dasharray="112.59 251.33" stroke-dashoffset="-0.00" transform="rotate(-90 276 112)"/>
-  <circle cx="276" cy="112" r="40" fill="none" stroke="#f1e05a" stroke-width="14" stroke-dasharray="98.02 251.33" stroke-dashoffset="-112.59" transform="rotate(-90 276 112)"/>
+  <circle cx="276" cy="112" r="40" fill="none" stroke="#3178c6" stroke-width="14" stroke-dasharray="112.85 251.33" stroke-dashoffset="-0.00" transform="rotate(-90 276 112)"/>
+  <circle cx="276" cy="112" r="40" fill="none" stroke="#f1e05a" stroke-width="14" stroke-dasharray="97.77 251.33" stroke-dashoffset="-112.85" transform="rotate(-90 276 112)"/>
   <circle cx="276" cy="112" r="40" fill="none" stroke="#3572A5" stroke-width="14" stroke-dasharray="18.85 251.33" stroke-dashoffset="-210.61" transform="rotate(-90 276 112)"/>
   <circle cx="276" cy="112" r="40" fill="none" stroke="#DA5B0B" stroke-width="14" stroke-dasharray="15.58 251.33" stroke-dashoffset="-229.46" transform="rotate(-90 276 112)"/>
   <circle cx="276" cy="112" r="40" fill="none" stroke="#663399" stroke-width="14" stroke-dasharray="6.28 251.33" stroke-dashoffset="-245.04" transform="rotate(-90 276 112)"/>

@@ -34,7 +34,7 @@
       <b><a href="https://github.com/SrivarsanK/Glide">Glide</a></b><br/>
       <sub>Local-first visual editor for React, Vue, Svelte & Astro with atomic AST write-back and 18 MCP tools.</sub><br/><br/>
       <a href="https://github.com/SrivarsanK/Glide">
-        <!-- METRIC:GLIDE_BADGE:START --><img src="https://img.shields.io/badge/OPEN%20SOURCE-253%20Stars%20%7C%20v3.2.0-dc2626?style=flat-square" alt="Open Source"/><!-- METRIC:GLIDE_BADGE:END -->
+        <!-- METRIC:GLIDE_BADGE:START --><img src="https://img.shields.io/badge/OPEN%20SOURCE-253%20Stars%20%7C%20v3.2.1-dc2626?style=flat-square" alt="Open Source"/><!-- METRIC:GLIDE_BADGE:END -->
       </a><br/>
       <sub>🔗 <a href="https://github.com/SrivarsanK/Glide"><b>GitHub</b></a> · <a href="https://www.glidesrc.com/"><b>glidesrc.com</b></a> · <a href="https://www.npmjs.com/package/@srivarsank/glide"><b><!-- METRIC:GLIDE_NPM:START -->npm (3,493+)<!-- METRIC:GLIDE_NPM:END --></b></a></sub><br/>
       <sub><b>Tags:</b> TypeScript · AST · Vite · MCP</sub>
