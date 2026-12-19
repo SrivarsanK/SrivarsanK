@@ -6,7 +6,7 @@
 
 **`AI, Systems & Full-Stack Developer`** | Building dev tools, AI systems, and embedded digital twins.
 
-- 🌟 Building **[Glide](https://github.com/SrivarsanK/Glide)** (<!-- METRIC:GLIDE_INLINE:START -->`256★`, `3,493+ npm`<!-- METRIC:GLIDE_INLINE:END -->) and **[PranRakshak](https://github.com/SrivarsanK/PranRakshak)** (Vishwakarma Awards Stage 3)
+- 🌟 Building **[Glide](https://github.com/SrivarsanK/Glide)** (<!-- METRIC:GLIDE_INLINE:START -->`256★`, `3,983+ npm`<!-- METRIC:GLIDE_INLINE:END -->) and **[PranRakshak](https://github.com/SrivarsanK/PranRakshak)** (Vishwakarma Awards Stage 3)
 - ⚡ Technical Lead at **DSC SRM IST Ramapuram** | Organizer, **[Hackcelerate](https://www.hackcelerate.org/)** (3,700+ participants)
 - 🎓 B.Tech AI, SRM Institute of Science & Technology (Ramapuram) | Class of 2028
 - 🌐 **[srivarsank.github.io](https://srivarsank.github.io/)** | 📍 Chennai, Tamil Nadu, India
@@ -36,7 +36,7 @@
       <a href="https://github.com/SrivarsanK/Glide">
         <!-- METRIC:GLIDE_BADGE:START --><img src="https://img.shields.io/badge/OPEN%20SOURCE-256%20Stars%20%7C%20v3.2.1-dc2626?style=flat-square" alt="Open Source"/><!-- METRIC:GLIDE_BADGE:END -->
       </a><br/>
-      <sub>🔗 <a href="https://github.com/SrivarsanK/Glide"><b>GitHub</b></a> · <a href="https://www.glidesrc.com/"><b>glidesrc.com</b></a> · <a href="https://www.npmjs.com/package/@srivarsank/glide"><b><!-- METRIC:GLIDE_NPM:START -->npm (3,493+)<!-- METRIC:GLIDE_NPM:END --></b></a></sub><br/>
+      <sub>🔗 <a href="https://github.com/SrivarsanK/Glide"><b>GitHub</b></a> · <a href="https://www.glidesrc.com/"><b>glidesrc.com</b></a> · <a href="https://www.npmjs.com/package/@srivarsank/glide"><b><!-- METRIC:GLIDE_NPM:START -->npm (3,983+)<!-- METRIC:GLIDE_NPM:END --></b></a></sub><br/>
       <sub><b>Tags:</b> TypeScript · AST · Vite · MCP</sub>
     </td>
     <td align="center" width="33%" valign="top">
