@@ -6,9 +6,9 @@
   "ownStars": 406,
   "glideStars": 256,
   "botStars": 181,
-  "totalPrs": 135,
+  "totalPrs": 137,
   "totalIssues": 61,
-  "totalContributions": 13130,
+  "totalContributions": 13133,
   "currentStreak": 42,
   "currentStreakStart": "2026-11-11",
   "currentStreakEnd": "2026-12-22",
@@ -18,12 +18,12 @@
   "topLanguages": [
     {
       "name": "TypeScript",
-      "pct": 44.9,
+      "pct": 45.1,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "pct": 38.9,
+      "pct": 38.8,
       "color": "#f1e05a"
     },
     {
@@ -33,7 +33,7 @@
     },
     {
       "name": "Jupyter Notebook",
-      "pct": 6.2,
+      "pct": 6.1,
       "color": "#DA5B0B"
     },
     {
