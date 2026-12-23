@@ -6,9 +6,9 @@
   "ownStars": 407,
   "glideStars": 257,
   "botStars": 181,
-  "totalPrs": 137,
+  "totalPrs": 139,
   "totalIssues": 61,
-  "totalContributions": 13137,
+  "totalContributions": 13141,
   "currentStreak": 43,
   "currentStreakStart": "2026-11-11",
   "currentStreakEnd": "2026-12-23",
@@ -18,17 +18,17 @@
   "topLanguages": [
     {
       "name": "TypeScript",
-      "pct": 45.1,
+      "pct": 45.4,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "pct": 38.8,
+      "pct": 38.6,
       "color": "#f1e05a"
     },
     {
       "name": "Python",
-      "pct": 7.5,
+      "pct": 7.4,
       "color": "#3572A5"
     },
     {
@@ -43,5 +43,5 @@
     }
   ],
   "glideVersion": "v3.2.1",
-  "glideNpmDownloads": 4157
+  "glideNpmDownloads": 4196
 }
