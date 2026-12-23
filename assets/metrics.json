@@ -1,14 +1,14 @@
 {
   "createdDate": "2025-02-15",
-  "followers": 54,
+  "followers": 55,
   "publicRepos": 76,
-  "totalStars": 639,
-  "ownStars": 407,
-  "glideStars": 257,
+  "totalStars": 640,
+  "ownStars": 408,
+  "glideStars": 258,
   "botStars": 181,
-  "totalPrs": 139,
+  "totalPrs": 141,
   "totalIssues": 61,
-  "totalContributions": 13141,
+  "totalContributions": 13145,
   "currentStreak": 43,
   "currentStreakStart": "2026-11-11",
   "currentStreakEnd": "2026-12-23",
@@ -18,12 +18,12 @@
   "topLanguages": [
     {
       "name": "TypeScript",
-      "pct": 45.4,
+      "pct": 45.9,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "pct": 38.6,
+      "pct": 38.3,
       "color": "#f1e05a"
     },
     {
@@ -33,12 +33,12 @@
     },
     {
       "name": "Jupyter Notebook",
-      "pct": 6.1,
+      "pct": 6.0,
       "color": "#DA5B0B"
     },
     {
       "name": "CSS",
-      "pct": 2.5,
+      "pct": 2.4,
       "color": "#663399"
     }
   ],
