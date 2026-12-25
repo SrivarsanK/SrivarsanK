@@ -2,13 +2,13 @@
   "createdDate": "2025-02-15",
   "followers": 55,
   "publicRepos": 69,
-  "totalStars": 624,
-  "ownStars": 388,
-  "glideStars": 260,
-  "botStars": 185,
-  "totalPrs": 154,
+  "totalStars": 627,
+  "ownStars": 389,
+  "glideStars": 261,
+  "botStars": 187,
+  "totalPrs": 156,
   "totalIssues": 61,
-  "totalContributions": 13206,
+  "totalContributions": 13221,
   "currentStreak": 45,
   "currentStreakStart": "2026-11-11",
   "currentStreakEnd": "2026-12-25",
@@ -18,30 +18,30 @@
   "topLanguages": [
     {
       "name": "TypeScript",
-      "pct": 68.6,
+      "pct": 71.1,
       "color": "#3178c6"
     },
     {
-      "name": "JavaScript",
-      "pct": 10.3,
-      "color": "#f1e05a"
-    },
-    {
-      "name": "Jupyter Notebook",
-      "pct": 7.8,
-      "color": "#DA5B0B"
-    },
-    {
       "name": "Rust",
-      "pct": 7.3,
+      "pct": 12.6,
       "color": "#dea584"
     },
     {
+      "name": "Jupyter Notebook",
+      "pct": 8.0,
+      "color": "#DA5B0B"
+    },
+    {
       "name": "Python",
-      "pct": 6.0,
+      "pct": 4.2,
       "color": "#3572A5"
+    },
+    {
+      "name": "JavaScript",
+      "pct": 4.1,
+      "color": "#f1e05a"
     }
   ],
   "glideVersion": "v3.2.1",
-  "glideNpmDownloads": 4316
+  "glideNpmDownloads": 4724
 }
