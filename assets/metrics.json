@@ -1,45 +1,45 @@
 {
   "createdDate": "2025-02-15",
   "followers": 55,
-  "publicRepos": 76,
-  "totalStars": 643,
-  "ownStars": 410,
+  "publicRepos": 69,
+  "totalStars": 624,
+  "ownStars": 388,
   "glideStars": 260,
-  "botStars": 182,
-  "totalPrs": 143,
+  "botStars": 185,
+  "totalPrs": 154,
   "totalIssues": 61,
-  "totalContributions": 13158,
-  "currentStreak": 44,
+  "totalContributions": 13206,
+  "currentStreak": 45,
   "currentStreakStart": "2026-11-11",
-  "currentStreakEnd": "2026-12-24",
-  "longestStreak": 44,
+  "currentStreakEnd": "2026-12-25",
+  "longestStreak": 45,
   "longestStreakStart": "2026-11-11",
-  "longestStreakEnd": "2026-12-24",
+  "longestStreakEnd": "2026-12-25",
   "topLanguages": [
     {
       "name": "TypeScript",
-      "pct": 45.9,
+      "pct": 68.6,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "pct": 38.3,
+      "pct": 10.3,
       "color": "#f1e05a"
     },
     {
-      "name": "Python",
-      "pct": 7.4,
-      "color": "#3572A5"
-    },
-    {
       "name": "Jupyter Notebook",
-      "pct": 6.0,
+      "pct": 7.8,
       "color": "#DA5B0B"
     },
     {
-      "name": "CSS",
-      "pct": 2.4,
-      "color": "#663399"
+      "name": "Rust",
+      "pct": 7.3,
+      "color": "#dea584"
+    },
+    {
+      "name": "Python",
+      "pct": 6.0,
+      "color": "#3572A5"
     }
   ],
   "glideVersion": "v3.2.1",

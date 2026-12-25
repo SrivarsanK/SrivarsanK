@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" fill="none" role="img" aria-label="GitHub Contribution Streak for SrivarsanK">
-  <title>GitHub Contribution Streak: 13,158 total, 44 day current streak, 44 day longest streak</title>
+  <title>GitHub Contribution Streak: 13,206 total, 45 day current streak, 45 day longest streak</title>
   <defs>
     <pattern id="grid-streak" width="16" height="16" patternUnits="userSpaceOnUse">
       <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#181B24" stroke-width="1"/>
@@ -35,7 +35,7 @@
   <rect x="479" y="10" width="6" height="6" fill="#232632" stroke="#454A5C" stroke-width="1"/>
 
   <!-- Left: Total Contributions -->
-  <text x="86" y="100" text-anchor="middle" fill="#F5F6F8" class="g-num">13,158</text>
+  <text x="86" y="100" text-anchor="middle" fill="#F5F6F8" class="g-num">13,206</text>
   <text x="86" y="124" text-anchor="middle" fill="#A1A6B3" class="g-key">CONTRIBUTIONS</text>
   <text x="86" y="144" text-anchor="middle" fill="#6C7280" class="g-sub">Feb 15, 2025 - Present</text>
 
@@ -56,12 +56,12 @@
     <rect x="6" y="6" width="3" height="6" fill="#FACC15"/>
     <rect x="3" y="9" width="9" height="3" fill="#FACC15"/>
   </g>
-  <text x="247.5" y="114" text-anchor="middle" fill="#38BDF8" class="g-num" style="font-size:32px;">44</text>
+  <text x="247.5" y="114" text-anchor="middle" fill="#38BDF8" class="g-num" style="font-size:32px;">45</text>
   <text x="247.5" y="136" text-anchor="middle" fill="#F5F6F8" class="g-key">CURRENT STREAK</text>
-  <text x="247.5" y="156" text-anchor="middle" fill="#8E94A4" class="g-sub">Nov 11 - Dec 24</text>
+  <text x="247.5" y="156" text-anchor="middle" fill="#8E94A4" class="g-sub">Nov 11 - Dec 25</text>
 
   <!-- Right: Longest Streak -->
-  <text x="409" y="100" text-anchor="middle" fill="#4ADE80" class="g-num">44</text>
+  <text x="409" y="100" text-anchor="middle" fill="#4ADE80" class="g-num">45</text>
   <text x="409" y="124" text-anchor="middle" fill="#A1A6B3" class="g-key">LONGEST STREAK</text>
-  <text x="409" y="144" text-anchor="middle" fill="#6C7280" class="g-sub">Nov 11 - Dec 24</text>
+  <text x="409" y="144" text-anchor="middle" fill="#6C7280" class="g-sub">Nov 11 - Dec 25</text>
 </svg>
