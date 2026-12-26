@@ -101,7 +101,7 @@
       <b><a href="https://github.com/SrivarsanK/discordbot">DSC Discord Bot</a></b><br/>
       <sub>Community automation bot with 2-factor Tesseract OCR + LeetCode API verification, Lavalink, and dashboard.</sub><br/><br/>
       <a href="https://github.com/SrivarsanK/discordbot">
-        <!-- METRIC:DSCBOT_BADGE:START --><img src="https://img.shields.io/badge/OPEN%20SOURCE-187%20Stars%20%7C%20Production-4f46e5?style=flat-square" alt="Open Source Production Bot"/><!-- METRIC:DSCBOT_BADGE:END -->
+        <!-- METRIC:DSCBOT_BADGE:START --><img src="https://img.shields.io/badge/OPEN%20SOURCE-189%20Stars%20%7C%20Production-4f46e5?style=flat-square" alt="Open Source Production Bot"/><!-- METRIC:DSCBOT_BADGE:END -->
       </a><br/>
       <sub>🔗 <a href="https://github.com/SrivarsanK/discordbot"><b>GitHub</b></a> · <a href="https://bot.developerstudents.club"><b>Live Site</b></a></sub><br/>
       <sub><b>Tags:</b> Node.js · discord.js · PostgreSQL · OCR</sub>
