@@ -68,29 +68,28 @@
   </tr>
   <tr>
     <td align="center" width="33%" valign="top">
-      <a href="https://github.com/SrivarsanK/SIH-inthack-2026">
+      <a href="https://srivarsank.github.io/projects/yara/">
         <img src="https://raw.githubusercontent.com/SrivarsanK/SrivarsanK/main/yara.png?v=2" width="100%" alt="YARA Real-Time Public Transit Intelligence"/>
       </a>
       <br/><br/>
-      <b><a href="https://github.com/SrivarsanK/SIH-inthack-2026">YARA</a></b><br/>
+      <b><a href="https://srivarsank.github.io/projects/yara/">YARA</a></b><br/>
       <sub>Real-time Chennai MTC transit platform with FastAPI, MQTT, and Kalman Filtering over 60s GPS dropouts.</sub><br/><br/>
-      <a href="https://github.com/SrivarsanK/SIH-inthack-2026">
+      <a href="https://srivarsank.github.io/projects/yara/">
         <img src="https://img.shields.io/badge/HACKATHON-SIH%202026-059669?style=flat-square" alt="Smart India Hackathon 2026"/>
       </a><br/>
-      <sub>🔗 <a href="https://github.com/SrivarsanK/SIH-inthack-2026"><b>GitHub</b></a> · <a href="https://github.com/SrivarsanK/YARA-mobile"><b>Mobile App</b></a></sub><br/>
+      <sub>🔗 <a href="https://github.com/SrivarsanK/YARA-mobile"><b>Mobile App</b></a></sub><br/>
       <sub><b>Tags:</b> FastAPI · MQTT · Kalman Filter · React Native</sub>
     </td>
     <td align="center" width="33%" valign="top">
-      <a href="https://github.com/SrivarsanK/aws_a4b">
+      <a href="https://srivarsank.github.io/projects/nexus-solo/">
         <img src="https://raw.githubusercontent.com/SrivarsanK/SrivarsanK/main/nexussolo.png" width="100%" alt="Nexus Solo AI Creator Command Center"/>
       </a>
       <br/><br/>
-      <b><a href="https://github.com/SrivarsanK/aws_a4b">Nexus Solo</a></b><br/>
+      <b><a href="https://srivarsank.github.io/projects/nexus-solo/">Nexus Solo</a></b><br/>
       <sub>5-agent LangGraph platform automating creator content, trends, crisis, and analytics across 10 Indian languages.</sub><br/><br/>
       <a href="https://hack2skill.com/event/ai-for-bharat">
         <img src="https://img.shields.io/badge/HACKATHON-AWS%20AI%20for%20Bharat%20%7C%20Semi--Finalist-d97706?style=flat-square" alt="AWS AI for Bharat Semi-Finalist"/>
       </a><br/>
-      <sub>🔗 <a href="https://github.com/SrivarsanK/aws_a4b"><b>GitHub Repo</b></a></sub><br/>
       <sub><b>Tags:</b> Python · LangGraph · LLMs · AWS</sub>
     </td>
     <td align="center" width="33%" valign="top">
@@ -115,8 +114,8 @@
 
 - **Stage 3 Qualifier**, [Vishwakarma Awards 2026-27](https://www.vishwakarma-awards.org/) (2026) · [PranRakshak](https://github.com/SrivarsanK/PranRakshak)
 - **Semi-Finalist**, [Guidewire DEVTrails 2026](https://www.guidewire.com/resources/blog/developers/guidewire-devtrails-turns-a-university-hackathon-into-a-real-world-build) (2026) · [RideSuraksha](https://github.com/SrivarsanK/RideSuraksha)
-- **Semi-Finalist**, [AWS AI for Bharat Hackathon 2026](https://hack2skill.com/event/ai-for-bharat) (2026) · [Nexus Solo](https://github.com/SrivarsanK/aws_a4b)
-- **16th Place (Final Round)**, [IndiaAI Impact Gen-AI Hackathon 2025, CNI, IISc Bangalore](https://cni.iisc.ac.in/hackathons/gen-AI-2025/) (2025) · [UrjaBandhu](https://github.com/SrivarsanK/UrjaBandhu)
+- **Semi-Finalist**, [AWS AI for Bharat Hackathon 2026](https://hack2skill.com/event/ai-for-bharat) (2026) · [Nexus Solo](https://srivarsank.github.io/projects/nexus-solo/)
+- **16th Place (Final Round)**, [IndiaAI Impact Gen-AI Hackathon 2025, CNI, IISc Bangalore](https://cni.iisc.ac.in/hackathons/gen-AI-2025/) (2025) · [UrjaBandhu](https://srivarsank.github.io/projects/urjabandhu/)
 - **4th Place (Final Round)**, [OpenHack Hackathon, IISc Bangalore](https://unstop.com/hackathons/openhack-2025-indian-institute-of-science-iisc-bangalore-1389475) (2025) · [OraCAN](https://github.com/SrivarsanK/oral-cancer)
 - **1st Place**, Design-A-Thon Hackathon, IITM Research Park (2024) · [Post](https://lnkd.in/p/g4Mq_xzf)
 
