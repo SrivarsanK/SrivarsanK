@@ -8,38 +8,38 @@
   "botStars": 190,
   "totalPrs": 156,
   "totalIssues": 61,
-  "totalContributions": 13226,
-  "currentStreak": 46,
+  "totalContributions": 12560,
+  "currentStreak": 47,
   "currentStreakStart": "2026-11-11",
-  "currentStreakEnd": "2026-12-26",
-  "longestStreak": 46,
+  "currentStreakEnd": "2026-12-27",
+  "longestStreak": 47,
   "longestStreakStart": "2026-11-11",
-  "longestStreakEnd": "2026-12-26",
+  "longestStreakEnd": "2026-12-27",
   "topLanguages": [
     {
       "name": "TypeScript",
-      "pct": 70.6,
+      "pct": 67.5,
       "color": "#3178c6"
     },
     {
       "name": "Rust",
-      "pct": 13.4,
+      "pct": 16.8,
       "color": "#dea584"
     },
     {
       "name": "Jupyter Notebook",
-      "pct": 7.8,
+      "pct": 7.5,
       "color": "#DA5B0B"
     },
     {
-      "name": "Python",
-      "pct": 4.1,
-      "color": "#3572A5"
+      "name": "JavaScript",
+      "pct": 4.3,
+      "color": "#f1e05a"
     },
     {
-      "name": "JavaScript",
-      "pct": 4.0,
-      "color": "#f1e05a"
+      "name": "Python",
+      "pct": 3.9,
+      "color": "#3572A5"
     }
   ],
   "glideVersion": "v3.2.1",
