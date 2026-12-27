@@ -6,9 +6,9 @@
   "ownStars": 388,
   "glideStars": 260,
   "botStars": 190,
-  "totalPrs": 156,
+  "totalPrs": 161,
   "totalIssues": 61,
-  "totalContributions": 12560,
+  "totalContributions": 12574,
   "currentStreak": 47,
   "currentStreakStart": "2026-11-11",
   "currentStreakEnd": "2026-12-27",
@@ -28,12 +28,12 @@
     },
     {
       "name": "Jupyter Notebook",
-      "pct": 7.5,
+      "pct": 7.4,
       "color": "#DA5B0B"
     },
     {
       "name": "JavaScript",
-      "pct": 4.3,
+      "pct": 4.4,
       "color": "#f1e05a"
     },
     {
@@ -43,5 +43,5 @@
     }
   ],
   "glideVersion": "v3.2.1",
-  "glideNpmDownloads": 4822
+  "glideNpmDownloads": 4885
 }
