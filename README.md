@@ -110,6 +110,17 @@
 
 ---
 
+## 🌍 Open-Source Contributions
+
+- **[secfoo-com/secfoo](https://github.com/secfoo-com/secfoo)** (`1.1k★`, AI Security / SAST) · Capped and paginated SAST Top CWEs, findings, and project tables · [PR #411](https://github.com/secfoo-com/secfoo/pull/411)
+- **[stigmer/stigmer](https://github.com/stigmer/stigmer)** (AI Agent Backend) · Guarded null `name` in Java SDK `toProto()` codegen across 27 generated inputs · [PR #3973](https://github.com/stigmer/stigmer/pull/3973)
+- **[brekkylab/backlot](https://github.com/brekkylab/backlot)** (SaaS API Emulator) · Fixed GitHub `/search/issues` qualifier parsing (`is:`, `type:`, bare values) · [PR #2074](https://github.com/brekkylab/backlot/pull/2074)
+- **[blixvip/NullMotion](https://github.com/blixvip/NullMotion)** (`1.5k★`, Motion Graphics) · Added MP4 export width, frame rate, and quality settings · [PR #113](https://github.com/blixvip/NullMotion/pull/113)
+- **[blixvip/html-anime](https://github.com/blixvip/html-anime)** (Agent Animation) · Reported actual vs. expected values in probe mismatch errors · [PR #72](https://github.com/blixvip/html-anime/pull/72)
+- **[ch-bas/cctv-camera-database](https://github.com/ch-bas/cctv-camera-database)** · Added system colour-scheme fallback when no theme is saved · [PR #522](https://github.com/ch-bas/cctv-camera-database/pull/522)
+
+---
+
 ## 🏆 Achievements
 
 - **Stage 3 Qualifier**, [Vishwakarma Awards 2026-27](https://www.vishwakarma-awards.org/) (2026) · [PranRakshak](https://github.com/SrivarsanK/PranRakshak)
